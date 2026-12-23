@@ -2,8 +2,9 @@
 #include <iostream>
 #include <iomanip>
 #include <cctype>
-#include <cstdlib> 
+#include <cstdlib>
 #include <limits>
+
 void clearScreen() {
 #ifdef _WIN32
     system("cls");
@@ -11,14 +12,15 @@ void clearScreen() {
     system("clear");
 #endif
 }
-void drawBoard(const int board[4][4], int score, int highScore) {
+
+void drawBoard(const int board[SIZE][SIZE], int score, int highScore) {
     clearScreen();
     std::cout << "=== ИГРА 2048 ===\n";
     std::cout << "Счет: " << score << "  |  Рекорд: " << highScore << "\n";
     std::cout << "+------+------+------+------+\n";
-    for (int i = 0; i < 4; ++i) {
+    for (int i = 0; i < SIZE; ++i) {
         std::cout << "|";
-        for (int j = 0; j < 4; ++j) {
+        for (int j = 0; j < SIZE; ++j) {
             if (board[i][j] == 0) {
                 std::cout << "  .   |";
             }
@@ -30,6 +32,7 @@ void drawBoard(const int board[4][4], int score, int highScore) {
     }
     std::cout << "Управление: W (вверх), A (влево), S (вниз), D (вправо), Q (выход)\n";
 }
+
 char getInput() {
     char input;
     while (true) {
@@ -50,4 +53,3 @@ char getInput() {
         }
     }
 }
-

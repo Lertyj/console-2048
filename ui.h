@@ -1,8 +1,6 @@
-#ifndef UI_H
-#define UI_H
+#pragma once
+#include "logic.h"
 
 void clearScreen();
-void drawBoard(const int board[4][4], int score, int highScore);
+void drawBoard(const int board[SIZE][SIZE], int score, int highScore);
 char getInput();
-
-#endif

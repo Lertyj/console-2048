@@ -1,6 +1,6 @@
 #include "logic.h"
 
-void moveLeft(int board[SIZE][SIZE]) {
+void moveLeft(int board[SIZE][SIZE], int& score) {
     for (int i = 0; i < SIZE; ++i) {
         int target = 0;
         for (int j = 0; j < SIZE; ++j) {
@@ -14,6 +14,7 @@ void moveLeft(int board[SIZE][SIZE]) {
             }
             else if (board[i][target] == val) {
                 board[i][target] *= 2;
+                score += board[i][target];
                 target++;
             }
             else {
@@ -24,7 +25,7 @@ void moveLeft(int board[SIZE][SIZE]) {
     }
 }
 
-void moveRight(int board[SIZE][SIZE]) {
+void moveRight(int board[SIZE][SIZE], int& score) {
     for (int i = 0; i < SIZE; ++i) {
         int target = SIZE - 1;
         for (int j = SIZE - 1; j >= 0; --j) {
@@ -38,6 +39,7 @@ void moveRight(int board[SIZE][SIZE]) {
             }
             else if (board[i][target] == val) {
                 board[i][target] *= 2;
+                score += board[i][target];
                 target--;
             }
             else {
@@ -48,7 +50,7 @@ void moveRight(int board[SIZE][SIZE]) {
     }
 }
 
-void moveUp(int board[SIZE][SIZE]) {
+void moveUp(int board[SIZE][SIZE], int& score) {
     for (int j = 0; j < SIZE; ++j) {
         int target = 0;
         for (int i = 0; i < SIZE; ++i) {
@@ -62,6 +64,7 @@ void moveUp(int board[SIZE][SIZE]) {
             }
             else if (board[target][j] == val) {
                 board[target][j] *= 2;
+                score += board[target][j];
                 target++;
             }
             else {
@@ -72,7 +75,7 @@ void moveUp(int board[SIZE][SIZE]) {
     }
 }
 
-void moveDown(int board[SIZE][SIZE]) {
+void moveDown(int board[SIZE][SIZE], int& score) {
     for (int j = 0; j < SIZE; ++j) {
         int target = SIZE - 1;
         for (int i = SIZE - 1; i >= 0; --i) {
@@ -86,6 +89,7 @@ void moveDown(int board[SIZE][SIZE]) {
             }
             else if (board[target][j] == val) {
                 board[target][j] *= 2;
+                score += board[target][j];
                 target--;
             }
             else {

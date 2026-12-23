@@ -1,5 +1,10 @@
 #pragma once
+#include "logic.h"
 
-void spawnTile();
-bool checkGameOver ();
+extern int board[SIZE][SIZE];
+extern int score;
+extern int highScore;
+
 void initGame();
+void spawnTile();
+bool checkGameOver();
