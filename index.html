@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Отчет по проекту Console-2048</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 30px auto;
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+
+        h1,
+        h2 {
+            color: #1f4e79;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #999;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #eef3f8;
+        }
+
+        .badge {
+            background: #2e7d32;
+            color: #fff;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Отчет по учебному проекту «Console-2048»</h1>
+
+    <h2>1. Название проекта</h2>
+    <p><strong>Console-2048</strong> — консольная реализация игры-головоломки 2048 на C++.</p>
+
+    <h2>2. Цель проекта</h2>
+    <p>Разработать модульное консольное приложение с игровой логикой 2048, системой подсчёта очков, валидацией ввода и
+        корректной поддержкой русской локали, используя Agile/Scrum и систему контроля версий Git.</p>
+
+    <h2>3. Сроки выполнения</h2>
+    <p><strong>Дата начала:</strong> 01.12.2026<br>
+        <strong>Дата завершения (Release 2):</strong> 23.12.2026
+    </p>
+
+    <h2>4. Состав команды и модули</h2>
+    <table>
+        <tr>
+            <th>Участник</th>
+            <th>Роль</th>
+            <th>Разработанный модуль / задачи</th>
+            <th>Оценка (из 10)</th>
+        </tr>
+        <tr>
+            <td>Худик Алексей</td>
+            <td>Scrum Master</td>
+            <td><code>main.cpp</code>, игровой цикл, интеграция, сборка, тест-кейсы, Wiki-документация, рефакторинг</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Прокопюк Артём</td>
+            <td>Developer</td>
+            <td><code>logic.cpp / logic.h</code> — сдвиги и слияния</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Гугуев Тимур</td>
+            <td>Developer</td>
+            <td><code>game.cpp / game.h</code> — состояние поля, спавн, Game Over</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Милевский Никита</td>
+            <td>Developer</td>
+            <td><code>ui.cpp / ui.h</code>, отрисовка, ввод, кодировка</td>
+            <td>10</td>
+        </tr>
+    </table>
+
+    <h2>5. Документация</h2>
+    <p>Полная документация (концепция, ТЗ, Product Backlog, User Stories, диаграммы Use Case, блок-схемы, план
+        тестирования) размещена в <a href="https://github.com/Lertyj/console-2048/wiki">Wiki репозитория GitHub</a>.</p>
+
+    <h2>6. Статус релиза</h2>
+    <p><span class="badge">Release 2 готов</span> Игра собрана, протестирована, русский интерфейс отображается
+        корректно.</p>
+</body>
+
+</html>
